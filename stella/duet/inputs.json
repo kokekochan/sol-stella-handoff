@@ -1,0 +1,38 @@
+{
+  "soleil": {
+    "revision": "f38e3f44cfc23724aef2adffefdc56b742e003d2",
+    "sources": {
+      "assets/fonts/dm-sans.woff2": "9fea608a947e67020c33cad9a6fe3d60c54119dfb8cff87768a8117a15ed7543",
+      "assets/fonts/dmsans-OFL.txt": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "assets/fonts/newsreader-OFL.txt": "fdfad38143ec470553cae82a1e45320bdd1b9ec70415d37bd0171051d8a4ded8",
+      "assets/fonts/newsreader-it.woff2": "99906c9fbba871e45030944f34dbdf9419ccba1d4cb383fc6f0a815d238b528a",
+      "assets/fonts/newsreader.woff2": "1c72a312cd94bb6e4fb7d16a84bb615f3c516a813706574aea1a97508537ce5f",
+      "assets/sun.svg": "7da2fd2343effb4c7162648a3af21acffbd8ecc9de7593a1c2b7937bf7685ee6",
+      "examples/search/mute.lua": "0bccee20e95d17d51fd7baba23dc1395adcbd0e10fb658ef21af6e319e5022ab",
+      "results/beta.json": "96738b5c1122d847a4159bf835831ac2cfbc9522b8b94c9079f22e61651133c0",
+      "soleil/__init__.py": "7ce56e83b6768e1bdb9a00ae1cbed11fe3e052b2cae6ae0358c226f5b5b441a5",
+      "soleil/emit.py": "b06cb79f183a7adace9038eda91437f3552e4ccce997568e84e7de935f2261fd",
+      "soleil/frontend.py": "43333fae033833087d86a7bc6ac23a7dde816bbe87455c2f9f2a9b4ddc3b3caf",
+      "soleil/ir.py": "cb2cad71605166a26f52dbee986f9fc8d4a090e18e993e6a4a608c5fd38682e6",
+      "soleil/panel.py": "8abe31a48479b55c75f2f2b3e1b5040ce29588a568d9ca9113de0de3fb12e22e",
+      "soleil/policy.py": "f251b17a5a8fd85d9d4255878882d0f8ea5ed5e1368660faea99a0d6664bcea0",
+      "tools/build.sh": "eb3d0549bfe9c1910514fc3e4a0eb03f0488ee2ee68d9f584aaaca2f92886ec1",
+      "tools/oracle.lua": "696cc33bcfeb1fec4263f54312dbe85d1af4569c5ab6f16808d2d4f2dd8332b5",
+      "tools/read_proto.c": "da416f3b52fb90bb404dbfa9beb34d1cc10efad6376bfc72ff0100a443a96218",
+      "tools/reference.c": "0008dd6b20f9f53dc322318c96066af0711ea9df3bc624465e025a33c2ee8b12"
+    }
+  },
+  "stella": {
+    "revision": "a62a0636ce137bb50575fd7cadab73dae091cc96",
+    "sources": {
+      "verified_native_ai/compilers/cap_ssa_compiler.py": "f29bfe8d0ddc4c99bdb306f6b321866ace6d41b3a00c4675a5c47cb18bd94357",
+      "verified_native_ai/compilers/x86_emitter.py": "f0e93f40b1786d2d52770b4ab54ee3b3eb3bc193530a11532fe8c6699c9bea9d",
+      "verified_native_ai/runtime/sealed_runtime.c": "c894280a0d9426fc6b2a5b6145f59f04f60b1b178315e45592acb27594cdd4fa",
+      "verified_native_ai/runtime/sealed_runtime.h": "079bab085356da701b014480a202cf39cfe096d965a142ca3b143c53a9705346",
+      "verified_native_ai/runtime/x86_byte_decoder.c": "c1c43405a3edd52739bb16f3e3fcc48284ed50c425461e1f6215a681073e91c8",
+      "verified_native_ai/runtime/x86_byte_decoder.h": "22cd6b56d73042fd496327f1b3b37381e61985c1e489ba9c1344d2dcc62f1fa8",
+      "verified_native_ai/src/arf_verify_prod_hardened.c": "0e0c47fe4ae6a4036cc35fef86389f829fc8f2fe5770ff19ee78bc814ace6cc7",
+      "verified_native_ai/src/arf_verify_rq4_hardened.c": "e7866127919ab2ec8cceea9b5d4bcbc87270b1132cafa496cbca90dbb8cd3615"
+    }
+  }
+}

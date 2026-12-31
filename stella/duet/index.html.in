@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Sol &amp; Stella · A stateful kiss</title>
+<link rel="icon" href="data:image/svg+xml;base64,{{FAVICON}}">
+<style>{{CSS}}</style>
+</head>
+<body>
+<div class="night">
+<header class="wrap">
+<a href="#top" class="brand" aria-label="Soleil and Stella"><i></i>soleil <span>×</span> <b>✦</b>stella</a>
+<nav><a href="#gate">Selection</a><a href="#pairs">Switches</a><a href="#proof">Proof</a></nav>
+</header>
+<main id="top" class="wrap">
+<section class="hero">
+<div class="intro">
+<div class="label"><i></i>A revolutive system meets a native verifier</div>
+<h1>Sol <em>&amp;</em> Stella</h1>
+<p>Stella checks which builds may run. Sol works out how to carry state from one to the next.</p>
+<p class="prompt">Try two mute commands. When the second build takes over, can it tell the mixer is already on?</p>
+<div class="ctrl">
+<label>First build<select id="first" aria-label="First build"></select></label>
+<div class="choices" role="group" aria-label="First command" id="cmd1"><button data-x="0">Off</button><button data-x="1">On</button></div>
+<label>Next build<select id="second" aria-label="Next build"></select></label>
+<div class="choices" role="group" aria-label="Second command" id="cmd2"><button data-x="0">Off</button><button data-x="1">On</button></div>
+</div>
+<div class="action"><button id="kiss" class="primary">Replay the kiss <span aria-hidden="true">♡</span></button><button class="under" id="reset">Reset</button></div>
+</div>
+<div class="right">
+<div class="sky" id="sky">
+<svg id="cosmos" viewBox="0 0 640 302" aria-label="State transfer between the two native builds" role="img">
+<defs>
+<radialGradient id="warm"><stop stop-color="#ffab23" stop-opacity=".21"/><stop offset="1" stop-color="#ffab23" stop-opacity="0"/></radialGradient>
+<radialGradient id="cool"><stop stop-color="#bd9bff" stop-opacity=".28"/><stop offset="1" stop-color="#bd9bff" stop-opacity="0"/></radialGradient>
+<linearGradient id="path"><stop stop-color="#ffb02e"/><stop offset=".5" stop-color="#f996a0"/><stop offset="1" stop-color="#c5afff"/></linearGradient>
+</defs>
+<g id="stars"></g>
+<g class="orbits">
+<ellipse transform="rotate(-12 320 144)" cx="320" cy="144" rx="298" ry="81"/>
+<ellipse transform="rotate(12 320 144)" cx="320" cy="144" rx="266" ry="83" stroke-dasharray="2 7"/>
+</g>
+<path d="M151 143 Q320 223 489 143" stroke="url(#path)" stroke-width="1.5" stroke-dasharray="3 7" fill="none" opacity=".8"/>
+<g id="sun"><circle cx="151" cy="143" r="151" fill="url(#warm)"/><circle cx="151" cy="143" r="68" fill="#ffb12c"/><text id="aCode" class="digit" x="151" y="165">1</text></g>
+<g id="star"><circle cx="489" cy="143" r="151" fill="url(#cool)"/><path d="M489 46 C503 113 519 129 586 143 C519 157 503 173 489 240 C475 173 459 157 392 143 C459 129 475 113 489 46Z" fill="#c6a9ff"/><text id="bCode" class="digit" x="489" y="165">0</text></g>
+<path id="heart" d="M0 10 C-4 6 -16 -1 -12 -9 C-9 -15 -3 -12 0 -7 C3 -12 9 -15 12 -9 C16 -1 4 6 0 10Z" fill="#ff96ad" transform="translate(320,130)"/>
+<text id="aLabel" class="starlabel" x="151" y="272">A · ON</text>
+<text id="bLabel" class="starlabel" x="489" y="272">B · ON</text>
+</svg>
+</div>
+<div class="card">
+<div class="smallrow"><h2 id="story">One command, two encodings</h2><span class="pill" id="verdict"></span></div>
+<div id="status" aria-live="polite"></div>
+<table class="traces" aria-label="Mixer writes on each call"><thead><tr><th>Channel 0</th><th>Call 1</th><th>Call 2</th></tr></thead><tbody id="traces"></tbody></table>
+</div>
+</div>
+</section>
+<div class="footnote"><span><i></i> Offline replay of measured native calls</span><span>Lua 5.5.1 &nbsp; / &nbsp; x86-64 &nbsp; / &nbsp; Lean 4.19</span></div>
+</main>
+</div>
+<div class="paper">
+<div class="wrap">
+<section class="part" id="gate">
+<div class="sectioncopy">
+<div class="label">01 &nbsp; / &nbsp; Admission and behavior</div>
+<h2>The smallest build <em>always writes.</em></h2>
+<p>Stella admitted seven scalar implementations under both native checks. X used just 22 bytes. It returned the right value and the right next state, yet it sent a redundant write for every repeated command.</p>
+<button class="inkbtn" id="control">Try build X <span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13L13 3M4 3H13V12" stroke="currentColor" fill="none" stroke-width="1.7"/></svg></span></button>
+</div>
+<div class="receipt">
+<div class="smallrow"><h3>Which mappings survive?</h3><span class="tag">27 candidates per build</span></div>
+<table class="gates" aria-label="Number of possible state mappings after each check">
+<thead><tr><th>Build</th><th>Bytes</th><th>Stella<small>Both modes</small></th><th>Return</th><th>+ State</th><th>+ Writes</th></tr></thead>
+<tbody id="gateRows"></tbody>
+</table>
+<p class="fine">Sol tries every assignment of off, on and reset to the codes 0, 1 and 2, including assignments that reuse a code. It sees the measured results, without the encoding key. The last column counts assignments that preserve all three observations.</p>
+</div>
+</section>
+<section class="part" id="pairs">
+<div class="sectioncopy">
+<div class="label">02 &nbsp; / &nbsp; All 36 ordered pairs</div>
+<h2>Every switch<br><em>has a witness.</em></h2>
+<p>Copying the stored number directly caused 48 extra writes and 24 missing writes in 144 two-call tests. Every change between distinct builds failed on at least one command pair.</p>
+<p>Choose a cell outside the diagonal to load a failing example. The main panel shows how Sol’s recovered mapping fixes it.</p>
+<div class="action"><button class="inkbtn" id="fixed">Show converted counts</button></div>
+</div>
+<div class="receipt">
+<div class="smallrow"><h3 id="gridTitle">Raw handoff errors</h3><span class="tag">Out of 4 command pairs</span></div>
+<div id="matrix" class="matrix" role="group" aria-label="Choose a pair of builds"></div>
+<p class="fine">Rows are the first build. Columns are the next build. The diagonal keeps the same build. All counts come from the captured transition tables.</p>
+</div>
+</section>
+</div>
+</div>
+<section class="proof night" id="proof">
+<div class="wrap">
+<div class="label">03 &nbsp; / &nbsp; Evidence</div>
+<h2>How far does <em>it hold?</em></h2>
+<div class="counts"><div><strong>3,257,436</strong><span>Histories per mode</span></div><div><strong>19,248,492</strong><span>Calls per mode</span></div><div><strong>0</strong><span>Converted mismatches</span></div></div>
+<div class="proofgrid">
+<div><h3>Measured in Stella</h3><p>We tested every sequence of one to six calls. Each call could use any of six builds and either command. Both prod and RQ4 matched uninterrupted Lua. Each mode ran the same histories.</p><button class="primary" id="replay">Replay every history <span aria-hidden="true">▶</span></button><p class="fine" id="progress" aria-live="polite">Your browser will replay the recorded tables against embedded Lua outputs.</p></div>
+<div><h3>Proved in Lean</h3><p>For the recorded tables, the mapping is unique. Passing state from A through B to C gives the same state as going straight from A to C. Any finite sequence preserves the returns, ordered writes and final logical state.</p><p class="fine">The proof takes the measurements as inputs. It does not certify the verifier, hardware or arbitrary Lua programs. The mixer is a mock. No audio device is involved.</p></div>
+</div>
+<details><summary>The Lua source</summary><pre>{{LUA}}</pre></details>
+<details><summary>Native admission and replay log</summary><pre>{{NATIVE}}</pre></details>
+<details><summary>The standalone Lean proof</summary><pre>{{LEAN}}</pre></details>
+<details><summary>Implementation and licenses</summary><p class="fine">Sol is short for Soleil. Stella is the native verifier project originally named awsmsrc. Soleil supplied the bounded Lua representation. Stella’s CapSSA backend emitted fresh scalar builds. One additional build deliberately changes the write rule. The numbers here describe this experiment alone.</p><pre>{{LICENSE}}</pre></details>
+<footer><span>Sol <em>♥</em> Stella</span><a href="#top">Back to the kiss ↑</a></footer>
+</div>
+</section>
+<script>
+const evidence={{DATA}};
+{{SCRIPT}}
+</script>
+</body>
+</html>

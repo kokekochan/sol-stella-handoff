@@ -1,0 +1,112 @@
+admit prod A 1 15 51 14 7 1 ebed0eadc2bae1c1
+admit prod B 1 15 54 14 7 2 3a351fafe4a56fca
+admit prod C 1 15 51 14 7 3 bc857505604e3458
+admit prod D 1 15 54 14 7 4 8ed7b92b1cbc0a6b
+admit prod E 1 15 54 14 7 5 2b689cf38f164348
+admit prod F 1 15 54 14 7 6 561b6453513c1c04
+admit prod X 1 15 22 6 3 1 ec627f21f8347e8c
+admit rq4 A 1 15 51 14 7 1 ebed0eadc2bae1c1
+admit rq4 B 1 15 54 14 7 2 3a351fafe4a56fca
+admit rq4 C 1 15 51 14 7 3 bc857505604e3458
+admit rq4 D 1 15 54 14 7 4 8ed7b92b1cbc0a6b
+admit rq4 E 1 15 54 14 7 5 2b689cf38f164348
+admit rq4 F 1 15 54 14 7 6 561b6453513c1c04
+admit rq4 X 1 15 22 6 3 1 ec627f21f8347e8c
+table prod A 0 27 8 3 8 27
+table prod B 10 1 2 25 10 25
+table prod C 0 29 8 29 8 5
+table prod D 12 1 12 25 4 25
+table prod E 10 29 2 29 10 5
+table prod F 12 27 12 3 4 27
+table prod X 8 27 8 27 8 27
+table rq4 A 0 27 8 3 8 27
+table rq4 B 10 1 2 25 10 25
+table rq4 C 0 29 8 29 8 5
+table rq4 D 12 1 12 25 4 25
+table rq4 E 10 29 2 29 10 5
+table rq4 F 12 27 12 3 4 27
+table rq4 X 8 27 8 27 8 27
+pair prod A A 0 0
+pair prod A B 2 2
+pair prod A C 1 0
+pair prod A D 2 1
+pair prod A E 2 1
+pair prod A F 1 0
+pair prod B A 2 2
+pair prod B B 0 0
+pair prod B C 2 1
+pair prod B D 1 0
+pair prod B E 1 0
+pair prod B F 2 1
+pair prod C A 1 0
+pair prod C B 2 1
+pair prod C C 0 0
+pair prod C D 2 2
+pair prod C E 1 0
+pair prod C F 2 1
+pair prod D A 2 1
+pair prod D B 1 0
+pair prod D C 2 2
+pair prod D D 0 0
+pair prod D E 2 1
+pair prod D F 1 0
+pair prod E A 2 1
+pair prod E B 1 0
+pair prod E C 1 0
+pair prod E D 2 1
+pair prod E E 0 0
+pair prod E F 2 2
+pair prod F A 1 0
+pair prod F B 2 1
+pair prod F C 2 1
+pair prod F D 1 0
+pair prod F E 2 2
+pair prod F F 0 0
+replay prod 1 12 12 0 12
+replay prod 2 144 288 120 216
+replay prod 3 1728 5184 2880 3456
+replay prod 4 20736 82944 51840 51840
+replay prod 5 248832 1244160 829440 746496
+replay prod 6 2985984 17915904 12441600 10450944
+pair rq4 A A 0 0
+pair rq4 A B 2 2
+pair rq4 A C 1 0
+pair rq4 A D 2 1
+pair rq4 A E 2 1
+pair rq4 A F 1 0
+pair rq4 B A 2 2
+pair rq4 B B 0 0
+pair rq4 B C 2 1
+pair rq4 B D 1 0
+pair rq4 B E 1 0
+pair rq4 B F 2 1
+pair rq4 C A 1 0
+pair rq4 C B 2 1
+pair rq4 C C 0 0
+pair rq4 C D 2 2
+pair rq4 C E 1 0
+pair rq4 C F 2 1
+pair rq4 D A 2 1
+pair rq4 D B 1 0
+pair rq4 D C 2 2
+pair rq4 D D 0 0
+pair rq4 D E 2 1
+pair rq4 D F 1 0
+pair rq4 E A 2 1
+pair rq4 E B 1 0
+pair rq4 E C 1 0
+pair rq4 E D 2 1
+pair rq4 E E 0 0
+pair rq4 E F 2 2
+pair rq4 F A 1 0
+pair rq4 F B 2 1
+pair rq4 F C 2 1
+pair rq4 F D 1 0
+pair rq4 F E 2 2
+pair rq4 F F 0 0
+replay rq4 1 12 12 0 12
+replay rq4 2 144 288 120 216
+replay rq4 3 1728 5184 2880 3456
+replay rq4 4 20736 82944 51840 51840
+replay rq4 5 248832 1244160 829440 746496
+replay rq4 6 2985984 17915904 12441600 10450944

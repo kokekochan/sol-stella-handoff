@@ -1,0 +1,9 @@
+/uploads/
+/logs/
+/--csv
+/.aws/
+.env
+__pycache__/
+*.pyc
+
+/.build/

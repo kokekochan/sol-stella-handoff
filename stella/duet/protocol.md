@@ -1,0 +1,14 @@
+# Sol × Stella · experiment design
+
+**Question.** Can a host recover a correct state handoff using only the behavior of implementations that have passed native admission?
+
+This local follow-up uses Soleil at `f38e3f44cfc23724aef2adffefdc56b742e003d2` and Stella (the repository originally named `awsmsrc`) at `a62a0636ce137bb50575fd7cadab73dae091cc96`. The two absolute C include paths in the runtime become repository-relative. Keep the verifier rules and runtime semantics fixed. This is separate from the rozamystica preregistration.
+
+1. Fix channel 0, Boolean commands and logical states off, on and reset. Use the existing Soleil mute source, its paired policy and Lua 5.5.1. Have the Lua process independently capture all six one-step observations and every command history through length six from reset. A write is an event on the mock channel. No audio device is involved.
+2. Generate one scalar implementation for every permutation of the three storage codes. Include a seventh negative control that always reports a write, even on a repeated command. Use Stella’s capability SSA backend. The only arguments are command (0–1) and stored code (0–2). The scalar result packs the return bit, two bits of stored state, write presence and the optional write value. Restrict execution to the fixed, generated examples.
+3. Require both native admission modes on each exact artifact before exercising it. Record every verdict, byte count and identity. Compare the six measured transitions in both modes. Keep the control separate from selectable versions. Admission is evidence about the native contract only.
+4. Give the inference step only the measured tables and the Lua observations. Exhaust all 27 total functions from the three logical states to the three storage codes. Count matches using returns alone, returns plus the next-state relation, and finally the full ordered observations. Require a unique invertible result for a selectable build. The control should have no complete match.
+5. Compose the inferred maps to transfer state between any two selected builds. For each of the 36 ordered pairs and four two-command traces, compare converted transfer and raw physical reuse. Predict at least one failure on every distinct pair under raw reuse. Count extra and missing writes separately.
+6. Replay all nonempty command and version histories through length six against uninterrupted Lua in each mode. Count histories and calls separately, without treating duplicate mode coverage as new histories. Fail if a converted return, ordered write or logical state differs. Use Lean to check the finite tables and the all-finite-traces implication under the inferred relation.
+
+These are deliberately tiny, fully observable deterministic machines. The result cannot establish correctness of the verifier, processor, source translator, arbitrary Lua programs or unmeasured implementations.

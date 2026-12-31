@@ -1,0 +1,820 @@
+{
+  "arguments": {
+    "command": [
+      0,
+      1
+    ],
+    "stored": [
+      0,
+      2
+    ]
+  },
+  "artifacts": {
+    "A": {
+      "bytes": 51,
+      "inference": {
+        "full": 1,
+        "matches": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "next_state": 3,
+        "returns": 27
+      },
+      "receipts": {
+        "prod": {
+          "accepted": true,
+          "blocks": 7,
+          "instructions": 14,
+          "runtime_digest": "ebed0eadc2bae1c1",
+          "seals": 15,
+          "version": 1
+        },
+        "rq4": {
+          "accepted": true,
+          "blocks": 7,
+          "instructions": 14,
+          "runtime_digest": "ebed0eadc2bae1c1",
+          "seals": 15,
+          "version": 1
+        }
+      },
+      "sha256": "00426a497458994cfc3b45bf366b1abce92edd6b347f3bde6ad85a2d0d7d09fa",
+      "table": [
+        0,
+        27,
+        8,
+        3,
+        8,
+        27
+      ]
+    },
+    "B": {
+      "bytes": 54,
+      "inference": {
+        "full": 1,
+        "matches": [
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "next_state": 3,
+        "returns": 27
+      },
+      "receipts": {
+        "prod": {
+          "accepted": true,
+          "blocks": 7,
+          "instructions": 14,
+          "runtime_digest": "3a351fafe4a56fca",
+          "seals": 15,
+          "version": 2
+        },
+        "rq4": {
+          "accepted": true,
+          "blocks": 7,
+          "instructions": 14,
+          "runtime_digest": "3a351fafe4a56fca",
+          "seals": 15,
+          "version": 2
+        }
+      },
+      "sha256": "a6aa24636e17b3d9004257b9f2530ad7e57a3f071561baa6b5d5eccf8910a7d2",
+      "table": [
+        10,
+        1,
+        2,
+        25,
+        10,
+        25
+      ]
+    },
+    "C": {
+      "bytes": 51,
+      "inference": {
+        "full": 1,
+        "matches": [
+          [
+            0,
+            2,
+            1
+          ]
+        ],
+        "next_state": 3,
+        "returns": 27
+      },
+      "receipts": {
+        "prod": {
+          "accepted": true,
+          "blocks": 7,
+          "instructions": 14,
+          "runtime_digest": "bc857505604e3458",
+          "seals": 15,
+          "version": 3
+        },
+        "rq4": {
+          "accepted": true,
+          "blocks": 7,
+          "instructions": 14,
+          "runtime_digest": "bc857505604e3458",
+          "seals": 15,
+          "version": 3
+        }
+      },
+      "sha256": "4c9023436b045d578c2681583ea6eb51d224af7968fc0b8dfa031003d44f1936",
+      "table": [
+        0,
+        29,
+        8,
+        29,
+        8,
+        5
+      ]
+    },
+    "D": {
+      "bytes": 54,
+      "inference": {
+        "full": 1,
+        "matches": [
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        "next_state": 3,
+        "returns": 27
+      },
+      "receipts": {
+        "prod": {
+          "accepted": true,
+          "blocks": 7,
+          "instructions": 14,
+          "runtime_digest": "8ed7b92b1cbc0a6b",
+          "seals": 15,
+          "version": 4
+        },
+        "rq4": {
+          "accepted": true,
+          "blocks": 7,
+          "instructions": 14,
+          "runtime_digest": "8ed7b92b1cbc0a6b",
+          "seals": 15,
+          "version": 4
+        }
+      },
+      "sha256": "a44866a48af6480f02e32f6a5f6ca35e407ba756add9f07226f396bbbd23bb4f",
+      "table": [
+        12,
+        1,
+        12,
+        25,
+        4,
+        25
+      ]
+    },
+    "E": {
+      "bytes": 54,
+      "inference": {
+        "full": 1,
+        "matches": [
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "next_state": 3,
+        "returns": 27
+      },
+      "receipts": {
+        "prod": {
+          "accepted": true,
+          "blocks": 7,
+          "instructions": 14,
+          "runtime_digest": "2b689cf38f164348",
+          "seals": 15,
+          "version": 5
+        },
+        "rq4": {
+          "accepted": true,
+          "blocks": 7,
+          "instructions": 14,
+          "runtime_digest": "2b689cf38f164348",
+          "seals": 15,
+          "version": 5
+        }
+      },
+      "sha256": "e0636235cb05fde6d63b54cf1d6f75c2d0e49004e79573c0312465e09bf132fd",
+      "table": [
+        10,
+        29,
+        2,
+        29,
+        10,
+        5
+      ]
+    },
+    "F": {
+      "bytes": 54,
+      "inference": {
+        "full": 1,
+        "matches": [
+          [
+            2,
+            1,
+            0
+          ]
+        ],
+        "next_state": 3,
+        "returns": 27
+      },
+      "receipts": {
+        "prod": {
+          "accepted": true,
+          "blocks": 7,
+          "instructions": 14,
+          "runtime_digest": "561b6453513c1c04",
+          "seals": 15,
+          "version": 6
+        },
+        "rq4": {
+          "accepted": true,
+          "blocks": 7,
+          "instructions": 14,
+          "runtime_digest": "561b6453513c1c04",
+          "seals": 15,
+          "version": 6
+        }
+      },
+      "sha256": "5c3606856acf6513fdf17413722eafd5e596ec693ae33a6f4b1347c8ab9d886a",
+      "table": [
+        12,
+        27,
+        12,
+        3,
+        4,
+        27
+      ]
+    },
+    "X": {
+      "bytes": 22,
+      "inference": {
+        "full": 0,
+        "matches": [],
+        "next_state": 3,
+        "returns": 27
+      },
+      "receipts": {
+        "prod": {
+          "accepted": true,
+          "blocks": 3,
+          "instructions": 6,
+          "runtime_digest": "ec627f21f8347e8c",
+          "seals": 15,
+          "version": 1
+        },
+        "rq4": {
+          "accepted": true,
+          "blocks": 3,
+          "instructions": 6,
+          "runtime_digest": "ec627f21f8347e8c",
+          "seals": 15,
+          "version": 1
+        }
+      },
+      "sha256": "1348c39288abfad854edde8818235cc9bfe978f21658ba40a83a86b8ab97d7d7",
+      "table": [
+        8,
+        27,
+        8,
+        27,
+        8,
+        27
+      ]
+    }
+  },
+  "edges": [
+    {
+      "extra": 0,
+      "mapping": [
+        0,
+        1,
+        2
+      ],
+      "missing": 0,
+      "new": "A",
+      "old": "A"
+    },
+    {
+      "extra": 2,
+      "mapping": [
+        1,
+        0,
+        2
+      ],
+      "missing": 2,
+      "new": "B",
+      "old": "A"
+    },
+    {
+      "extra": 1,
+      "mapping": [
+        0,
+        2,
+        1
+      ],
+      "missing": 0,
+      "new": "C",
+      "old": "A"
+    },
+    {
+      "extra": 2,
+      "mapping": [
+        2,
+        0,
+        1
+      ],
+      "missing": 1,
+      "new": "D",
+      "old": "A"
+    },
+    {
+      "extra": 2,
+      "mapping": [
+        1,
+        2,
+        0
+      ],
+      "missing": 1,
+      "new": "E",
+      "old": "A"
+    },
+    {
+      "extra": 1,
+      "mapping": [
+        2,
+        1,
+        0
+      ],
+      "missing": 0,
+      "new": "F",
+      "old": "A"
+    },
+    {
+      "extra": 2,
+      "mapping": [
+        1,
+        0,
+        2
+      ],
+      "missing": 2,
+      "new": "A",
+      "old": "B"
+    },
+    {
+      "extra": 0,
+      "mapping": [
+        0,
+        1,
+        2
+      ],
+      "missing": 0,
+      "new": "B",
+      "old": "B"
+    },
+    {
+      "extra": 2,
+      "mapping": [
+        2,
+        0,
+        1
+      ],
+      "missing": 1,
+      "new": "C",
+      "old": "B"
+    },
+    {
+      "extra": 1,
+      "mapping": [
+        0,
+        2,
+        1
+      ],
+      "missing": 0,
+      "new": "D",
+      "old": "B"
+    },
+    {
+      "extra": 1,
+      "mapping": [
+        2,
+        1,
+        0
+      ],
+      "missing": 0,
+      "new": "E",
+      "old": "B"
+    },
+    {
+      "extra": 2,
+      "mapping": [
+        1,
+        2,
+        0
+      ],
+      "missing": 1,
+      "new": "F",
+      "old": "B"
+    },
+    {
+      "extra": 1,
+      "mapping": [
+        0,
+        2,
+        1
+      ],
+      "missing": 0,
+      "new": "A",
+      "old": "C"
+    },
+    {
+      "extra": 2,
+      "mapping": [
+        1,
+        2,
+        0
+      ],
+      "missing": 1,
+      "new": "B",
+      "old": "C"
+    },
+    {
+      "extra": 0,
+      "mapping": [
+        0,
+        1,
+        2
+      ],
+      "missing": 0,
+      "new": "C",
+      "old": "C"
+    },
+    {
+      "extra": 2,
+      "mapping": [
+        2,
+        1,
+        0
+      ],
+      "missing": 2,
+      "new": "D",
+      "old": "C"
+    },
+    {
+      "extra": 1,
+      "mapping": [
+        1,
+        0,
+        2
+      ],
+      "missing": 0,
+      "new": "E",
+      "old": "C"
+    },
+    {
+      "extra": 2,
+      "mapping": [
+        2,
+        0,
+        1
+      ],
+      "missing": 1,
+      "new": "F",
+      "old": "C"
+    },
+    {
+      "extra": 2,
+      "mapping": [
+        1,
+        2,
+        0
+      ],
+      "missing": 1,
+      "new": "A",
+      "old": "D"
+    },
+    {
+      "extra": 1,
+      "mapping": [
+        0,
+        2,
+        1
+      ],
+      "missing": 0,
+      "new": "B",
+      "old": "D"
+    },
+    {
+      "extra": 2,
+      "mapping": [
+        2,
+        1,
+        0
+      ],
+      "missing": 2,
+      "new": "C",
+      "old": "D"
+    },
+    {
+      "extra": 0,
+      "mapping": [
+        0,
+        1,
+        2
+      ],
+      "missing": 0,
+      "new": "D",
+      "old": "D"
+    },
+    {
+      "extra": 2,
+      "mapping": [
+        2,
+        0,
+        1
+      ],
+      "missing": 1,
+      "new": "E",
+      "old": "D"
+    },
+    {
+      "extra": 1,
+      "mapping": [
+        1,
+        0,
+        2
+      ],
+      "missing": 0,
+      "new": "F",
+      "old": "D"
+    },
+    {
+      "extra": 2,
+      "mapping": [
+        2,
+        0,
+        1
+      ],
+      "missing": 1,
+      "new": "A",
+      "old": "E"
+    },
+    {
+      "extra": 1,
+      "mapping": [
+        2,
+        1,
+        0
+      ],
+      "missing": 0,
+      "new": "B",
+      "old": "E"
+    },
+    {
+      "extra": 1,
+      "mapping": [
+        1,
+        0,
+        2
+      ],
+      "missing": 0,
+      "new": "C",
+      "old": "E"
+    },
+    {
+      "extra": 2,
+      "mapping": [
+        1,
+        2,
+        0
+      ],
+      "missing": 1,
+      "new": "D",
+      "old": "E"
+    },
+    {
+      "extra": 0,
+      "mapping": [
+        0,
+        1,
+        2
+      ],
+      "missing": 0,
+      "new": "E",
+      "old": "E"
+    },
+    {
+      "extra": 2,
+      "mapping": [
+        0,
+        2,
+        1
+      ],
+      "missing": 2,
+      "new": "F",
+      "old": "E"
+    },
+    {
+      "extra": 1,
+      "mapping": [
+        2,
+        1,
+        0
+      ],
+      "missing": 0,
+      "new": "A",
+      "old": "F"
+    },
+    {
+      "extra": 2,
+      "mapping": [
+        2,
+        0,
+        1
+      ],
+      "missing": 1,
+      "new": "B",
+      "old": "F"
+    },
+    {
+      "extra": 2,
+      "mapping": [
+        1,
+        2,
+        0
+      ],
+      "missing": 1,
+      "new": "C",
+      "old": "F"
+    },
+    {
+      "extra": 1,
+      "mapping": [
+        1,
+        0,
+        2
+      ],
+      "missing": 0,
+      "new": "D",
+      "old": "F"
+    },
+    {
+      "extra": 2,
+      "mapping": [
+        0,
+        2,
+        1
+      ],
+      "missing": 2,
+      "new": "E",
+      "old": "F"
+    },
+    {
+      "extra": 0,
+      "mapping": [
+        0,
+        1,
+        2
+      ],
+      "missing": 0,
+      "new": "F",
+      "old": "F"
+    }
+  ],
+  "lua_output_sha256": "c0bb40470362210bceeea01e41ca1f656fc850da6e9dc590a01a002d27216948",
+  "lua_source_sha256": "0bccee20e95d17d51fd7baba23dc1395adcbd0e10fb658ef21af6e319e5022ab",
+  "lua_table": [
+    0,
+    27,
+    8,
+    3,
+    8,
+    27
+  ],
+  "lua_version": "5.5.1",
+  "modes": [
+    "prod",
+    "rq4"
+  ],
+  "paired_policy": 165,
+  "raw": {
+    "changed_pairs_with_error": 30,
+    "extra": 48,
+    "missing": 24,
+    "pairs": 36,
+    "traces": 144
+  },
+  "replay": {
+    "by_length": [
+      {
+        "calls": 12,
+        "length": 1,
+        "switches": 0,
+        "traces": 12,
+        "writes": 12
+      },
+      {
+        "calls": 288,
+        "length": 2,
+        "switches": 120,
+        "traces": 144,
+        "writes": 216
+      },
+      {
+        "calls": 5184,
+        "length": 3,
+        "switches": 2880,
+        "traces": 1728,
+        "writes": 3456
+      },
+      {
+        "calls": 82944,
+        "length": 4,
+        "switches": 51840,
+        "traces": 20736,
+        "writes": 51840
+      },
+      {
+        "calls": 1244160,
+        "length": 5,
+        "switches": 829440,
+        "traces": 248832,
+        "writes": 746496
+      },
+      {
+        "calls": 17915904,
+        "length": 6,
+        "switches": 12441600,
+        "traces": 2985984,
+        "writes": 10450944
+      }
+    ],
+    "mismatches": 0,
+    "per_mode": {
+      "calls": 19248492,
+      "switches": 13325880,
+      "traces": 3257436,
+      "writes": 11252964
+    }
+  },
+  "selected": {
+    "A": [
+      0,
+      1,
+      2
+    ],
+    "B": [
+      1,
+      0,
+      2
+    ],
+    "C": [
+      0,
+      2,
+      1
+    ],
+    "D": [
+      2,
+      0,
+      1
+    ],
+    "E": [
+      1,
+      2,
+      0
+    ],
+    "F": [
+      2,
+      1,
+      0
+    ]
+  },
+  "soleil": "f38e3f44cfc23724aef2adffefdc56b742e003d2",
+  "stella_base": "a62a0636ce137bb50575fd7cadab73dae091cc96",
+  "stella_sources": {
+    "compilers/cap_ssa_compiler.py": "f29bfe8d0ddc4c99bdb306f6b321866ace6d41b3a00c4675a5c47cb18bd94357",
+    "compilers/x86_emitter.py": "f0e93f40b1786d2d52770b4ab54ee3b3eb3bc193530a11532fe8c6699c9bea9d",
+    "runtime/sealed_runtime.c": "c894280a0d9426fc6b2a5b6145f59f04f60b1b178315e45592acb27594cdd4fa",
+    "runtime/sealed_runtime.h": "079bab085356da701b014480a202cf39cfe096d965a142ca3b143c53a9705346",
+    "runtime/x86_byte_decoder.c": "c1c43405a3edd52739bb16f3e3fcc48284ed50c425461e1f6215a681073e91c8",
+    "runtime/x86_byte_decoder.h": "22cd6b56d73042fd496327f1b3b37381e61985c1e489ba9c1344d2dcc62f1fa8",
+    "src/arf_verify_prod_hardened.c": "0e0c47fe4ae6a4036cc35fef86389f829fc8f2fe5770ff19ee78bc814ace6cc7",
+    "src/arf_verify_rq4_hardened.c": "e7866127919ab2ec8cceea9b5d4bcbc87270b1132cafa496cbca90dbb8cd3615"
+  }
+}
